@@ -15,11 +15,11 @@
 LX Music → 设置 → 自定义源 → 在线导入，贴下面的链接（国内加了 gh-proxy 加速）：
 
 ```
-https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/lx-cy-/main/jiexiang.js
-https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/lx-cy-/main/hyw.js
-https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/lx-cy-/main/changqing.js
-https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/lx-cy-/main/feichangdao.js
-https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/lx-cy-/main/xinglan.js
+https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/xzd-lx-cy/main/jiexiang.js
+https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/xzd-lx-cy/main/hyw.js
+https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/xzd-lx-cy/main/changqing.js
+https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/xzd-lx-cy/main/feichangdao.js
+https://gh-proxy.org/https://raw.githubusercontent.com/axjlzd/xzd-lx-cy/main/xinglan.js
 ```
 
 加速打不开就把开头的 `https://gh-proxy.org/` 删掉再试。也可以下载 `.js` 文件到手机"文件"App，用"本地导入"。
